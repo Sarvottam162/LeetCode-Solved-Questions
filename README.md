@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0037-sudoku-solver](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0037-sudoku-solver) |
 | [0076-minimum-window-substring](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0051-n-queens) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0037-sudoku-solver) |
 | [0054-spiral-matrix](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0064-minimum-path-sum) |
@@ -309,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0051-n-queens) |
@@ -569,5 +573,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0051-n-queens) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Sarvottam162/LeetCode-Solved-Questions/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
